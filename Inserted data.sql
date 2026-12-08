@@ -132,7 +132,7 @@ insert into student values(default,'piyush','parmar','parmarpiyush@gmail.com','M
 insert into student values(default,'maulik','patel','maulikpatel@gmail.com','M','varasani','maulik12');
 insert into student values(default,'ankit','sirshath','ankit1234@gmail.com','M','madras','ankit123');
 insert into student values(default,'jayesh','parmar','jayeshparmar@gmail.com','M','gwalior','jayesh12');
-insert into student values(default,'manan','parikh','[EMAIL REMOVED]','M','mumbai','manan123');
+insert into student values(default,'manan','parikh','mananparikhexample@gmail.com','M','mumbai','manan123');
 insert into student values(default,'manav','kumar','manavkumar@gmail.com','M','delhi','manav123');
 insert into student values(default,'nishita','patel','nishitapatel@gmail.com','F','kolkata','nishita1');
 insert into student values(default,'aditi','shah','aditishah@gmail.com','F','agra','aditi123');
